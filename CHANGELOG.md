@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Deprecated `firstOrderDate` in favor of `dateOfFirstActivity` in the `GET api/v2/portfolio/performance` endpoint
 - Upgraded `prettier` from version `3.8.4` to `3.9.6`
 
+### Fixed
+
+- Fixed the time in market of the portfolio summary to be empty if there is no activity
+
 ## 3.34.0 - 2026-07-25
 
 ### Changed
